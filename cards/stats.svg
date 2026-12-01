@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="195" viewBox="0 0 400 195" fill="none">
+<style>
+  .t { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #70a5fd; }
+  .l { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #a9b1d6; }
+  .v { font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #38bdae; }
+  .s { font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #a9b1d6; }
+  .fade { opacity: 0; animation: fade .6s ease-in-out forwards; }
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+</style>
+<rect x="0.5" y="0.5" rx="6" width="399" height="194" fill="#1a1b27"/>
+<text x="25" y="35" class="t">GitHub Stats</text>
+<g class="fade" style="animation-delay:150ms" transform="translate(25,65)"><circle cx="5" cy="-5" r="4" fill="#bf91f3"/><text x="18" class="l">Commits (2026):</text><text x="200" class="v">79</text></g><g class="fade" style="animation-delay:300ms" transform="translate(25,90)"><circle cx="5" cy="-5" r="4" fill="#bf91f3"/><text x="18" class="l">Pull requests:</text><text x="200" class="v">32</text></g><g class="fade" style="animation-delay:450ms" transform="translate(25,115)"><circle cx="5" cy="-5" r="4" fill="#bf91f3"/><text x="18" class="l">Followers:</text><text x="200" class="v">7</text></g><g class="fade" style="animation-delay:600ms" transform="translate(25,140)"><circle cx="5" cy="-5" r="4" fill="#bf91f3"/><text x="18" class="l">Public repositories:</text><text x="200" class="v">22</text></g><g class="fade" style="animation-delay:750ms" transform="translate(25,165)"><circle cx="5" cy="-5" r="4" fill="#bf91f3"/><text x="18" class="l">Contributed to:</text><text x="200" class="v">6</text></g>
+</svg>

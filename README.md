@@ -20,7 +20,7 @@
 - Software Engineering student
 - Exploring ideas and building creative (and sometimes crazy) stuff
 - Into software testing, APIs and well-crafted front-ends
-- Experimenting with AI and MCP servers
+- Experimenting with AI, Claude and MCP servers
 - Fun fact: I built a Battleship game in C with sockets
 
 ---
@@ -36,16 +36,16 @@
 ### GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=candidojoao&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=candidojoao&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img src="cards/stats.svg" alt="GitHub stats" />
+  <img src="cards/langs.svg" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=candidojoao&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=candidojoao&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=candidojoao&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="cards/activity.svg" alt="Contribution activity" />
 </p>
 
 ---
@@ -53,10 +53,10 @@
 ### Featured projects
 
 <p align="center">
-  <a href="https://github.com/candidojoao/poke-quiz-react"><img src="https://github-readme-stats.vercel.app/api/pin/?username=candidojoao&repo=poke-quiz-react&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/candidojoao/mcp-studeo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=candidojoao&repo=mcp-studeo&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/candidojoao/puffle-hub"><img src="https://github-readme-stats.vercel.app/api/pin/?username=candidojoao&repo=puffle-hub&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/candidojoao/batalhanaval"><img src="https://github-readme-stats.vercel.app/api/pin/?username=candidojoao&repo=batalhanaval&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/candidojoao/poke-quiz-react"><img src="cards/pin-poke-quiz-react.svg" alt="poke-quiz-react" /></a>
+  <a href="https://github.com/candidojoao/batalhanaval"><img src="cards/pin-batalhanaval.svg" alt="batalhanaval" /></a>
+  <a href="https://github.com/candidojoao/Aula-011"><img src="cards/pin-Aula-011.svg" alt="Aula-011" /></a>
+  <a href="https://github.com/candidojoao/Aula-010"><img src="cards/pin-Aula-010.svg" alt="Aula-010" /></a>
 </p>
 
 ---
