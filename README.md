@@ -28,9 +28,7 @@
 ### Tech stack
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,python,html,css,c,git,github,vscode&perline=6" />
-  </a>
+  <img src="stack.svg" alt="Java, Spring, JavaScript, TypeScript, React, Python, HTML, CSS, C, Git, GitHub, VS Code, Docker, AWS, Claude, CapRover, Amazon S3" />
 </p>
 
 ---
