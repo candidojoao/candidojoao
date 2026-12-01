@@ -55,8 +55,6 @@
 <p align="center">
   <a href="https://github.com/candidojoao/poke-quiz-react"><img src="cards/pin-poke-quiz-react.svg" alt="poke-quiz-react" /></a>
   <a href="https://github.com/candidojoao/batalhanaval"><img src="cards/pin-batalhanaval.svg" alt="batalhanaval" /></a>
-  <a href="https://github.com/candidojoao/Aula-011"><img src="cards/pin-Aula-011.svg" alt="Aula-011" /></a>
-  <a href="https://github.com/candidojoao/Aula-010"><img src="cards/pin-Aula-010.svg" alt="Aula-010" /></a>
 </p>
 
 ---
